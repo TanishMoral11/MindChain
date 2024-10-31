@@ -5,6 +5,11 @@
                 "internalType": "address",
                 "name": "initialOwner",
                 "type": "address"
+            },
+            {
+                "internalType": "address",
+                "name": "pyusdAddress",
+                "type": "address"
             }
         ],
         "stateMutability": "nonpayable",
@@ -350,6 +355,19 @@
         "outputs": [
             {
                 "internalType": "address",
+                "name": "",
+                "type": "address"
+            }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+    },
+    {
+        "inputs": [],
+        "name": "pyusd",
+        "outputs": [
+            {
+                "internalType": "contract IERC20",
                 "name": "",
                 "type": "address"
             }
